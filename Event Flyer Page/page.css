@@ -1,0 +1,107 @@
+html {
+  display: block;
+  background-color: gray;
+}
+
+body {
+  padding: 50px 10px;
+  margin: 0 auto;
+  width: 90vw;
+  min-height: calc(100vh - 100px);
+  background-color: white;
+  font-family: sans-serif;
+  text-align: center;
+  display: block;
+}
+
+header {
+  display: block;
+  unicode-bidi: isolate;
+}
+
+img {
+  overflow-clip-margin: content-box;
+  overflow: clip;
+}
+
+h1 {
+  display: block;
+  font-size: 2em;
+  margin-block-start: 0.67em;
+  margin-block-end: 0.67em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+}
+
+p {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  unicode-bidi: isolate;
+}
+
+b {
+  font-weight: bolder;
+}
+
+hr {
+  display: block;
+  width: 80%;
+  margin-block-start: 0.5em;
+  margin-block-end: 0.5em;
+  margin-inline-start: auto;
+  margin-inline-end: auto;
+  color: rgb(14, 13, 13);
+  unicode-bidi: isolate;
+  overflow: hidden;
+  border-style: inset;
+  border-width: 1px;
+}
+
+main {
+  margin: 0 auto;
+  display: block;
+  unicode-bidi: isolate;
+}
+
+section {
+  text-align: center;
+  padding: 50px 5px;
+  vertical-align: top;
+  display: inline-block;
+  min-height: 100px;
+  width: 30%;
+  unicode-bidi: isolate;
+}
+
+
+h2 {
+  display: block;
+  font-size: 1.5em;
+  margin-block-start: 0.83em;
+  margin-block-end: 0.83em;
+  margin-inline-start: 0px;
+  margin-inline-end: 0px;
+  font-weight: bold;
+  unicode-bidi: isolate;
+}
+
+ul {
+  text-align: left;
+  list-style: inside;
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  padding-inline-start: 75px;
+  unicode-bidi: isolate;
+}
+
+footer {
+  display: block;
+  unicode-bidi: isolate;
+  font-size: 1.2rem;
+}
